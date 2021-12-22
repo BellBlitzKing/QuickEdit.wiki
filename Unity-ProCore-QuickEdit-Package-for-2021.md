@@ -4,6 +4,8 @@ _**QuickEdit allows you to edit any mesh (and it's UVs!) right within Unity 3D. 
 * Instancing or Copies: edit as an instance, or make a unique copy!
 * Variety: one mesh can now become infinite variations!
 
+[Download Now in  GitHub](https://github.com/BellBlitzKing/QuickEdit/blob/main/QuickEdit_2021_Updated_3D.unitypackage?raw=true)
+
 **Real-Time Instancing:**
 QuickEdit adds full “instancing” support to your meshes. This means you can edit the mesh once, and all other objects sharing the same mesh will update to match, in real time. Alternatively, you can edit the mesh as a copy, and it won’t change any others.
 
